@@ -1,8 +1,53 @@
-import CursorReactiveCard from "@/components/ui/CursorReactiveCard";
 import SectionHeader from "@/components/ui/SectionHeader";
+import Image from "next/image";
 
-const agency = ["Publica contenido", "Reporta likes", "Mide alcance", "Entrega piezas"];
-const likeli = ["Detecta senales", "Mide intencion", "Conecta canales", "Optimiza reservas"];
+const likeliItems = [
+  "Sistema orientado a reservas",
+  "Senales medibles de intencion",
+  "Contenido conectado a conversion",
+  "Resenas tratadas como datos",
+  "Aprendizaje continuo",
+  "Vision de producto SaaS",
+];
+
+const agencyItems = [
+  "Publicaciones aisladas",
+  "Reportes de likes y alcance",
+  "Estrategia poco conectada a reservas",
+  "Resenas usadas como decoracion",
+  "Optimizacion manual y lenta",
+  "Servicio dificil de escalar",
+];
+
+function ComparisonRow({
+  item,
+  tone,
+}: {
+  item: string;
+  tone: "likeli" | "agency";
+}) {
+  const isLikeli = tone === "likeli";
+
+  return (
+    <div
+      className={`group grid min-h-16 grid-cols-[1rem_1fr] items-center gap-4 border-t px-1 py-4 transition-colors duration-200 ease-out ${
+        isLikeli
+          ? "border-[#ffeaea]/10 text-[#ffeaea] hover:bg-[#ffeaea]/[0.025]"
+          : "border-[#ffeaea]/[0.075] text-[#c7c7c7]/75 hover:bg-[#ffeaea]/[0.018] hover:text-[#c7c7c7]"
+      }`}
+    >
+      <span
+        className={`mono grid size-4 place-items-center text-[0.7rem] leading-none ${
+          isLikeli ? "text-[#d63a2f]" : "text-[#6e6e6e]"
+        }`}
+        aria-hidden="true"
+      >
+        {isLikeli ? "\u2713" : "\u00d7"}
+      </span>
+      <span className={isLikeli ? "font-semibold" : ""}>{item}</span>
+    </div>
+  );
+}
 
 export default function ComparisonSection() {
   return (
@@ -15,19 +60,61 @@ export default function ComparisonSection() {
           align="center"
         />
 
-        <div className="comparison-grid mt-12">
-          <div className="comparison-column comparison-muted">
-            <span className="mono text-[0.68rem] uppercase tracking-[0.15em] text-faint">Agencia tradicional</span>
-            {agency.map((item) => (
-              <p key={item}>{item}</p>
-            ))}
+        <div className="mx-auto mt-12 max-w-6xl">
+          <div className="grid items-stretch gap-4 md:grid-cols-2">
+            <section
+              className="relative isolate flex h-full min-h-[34rem] overflow-hidden rounded-[1.15rem] border border-[#d63a2f]/35 bg-[#181818] p-6 shadow-[0_28px_90px_rgb(0_0_0/0.32),inset_0_1px_0_rgb(255_234_234/0.08)] transition-transform duration-300 ease-out hover:-translate-y-0.5 md:p-7"
+              aria-label="Likeli"
+            >
+              <div
+                className="pointer-events-none absolute right-0 top-0 -z-10 h-48 w-64 bg-[radial-gradient(circle_at_70%_10%,rgb(214_58_47/0.32),transparent_68%)]"
+                aria-hidden="true"
+              />
+              <div
+                className="pointer-events-none absolute inset-0 -z-10 bg-[linear-gradient(145deg,rgb(255_234_234/0.06),transparent_58%)]"
+                aria-hidden="true"
+              />
+
+              <div className="flex min-h-0 w-full flex-col">
+                <header className="flex min-h-24 flex-col items-start justify-start gap-4">
+                  <Image
+                    src="/logos/likeli/likeli-white-transparent.png"
+                    alt="Likeli"
+                    width={132}
+                    height={42}
+                    className="h-9 w-auto object-contain"
+                  />
+                  <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-[#d63a2f]">Demand system</span>
+                </header>
+
+                <div className="mt-2 grid flex-1 content-stretch">
+                  {likeliItems.map((item) => (
+                    <ComparisonRow key={item} item={item} tone="likeli" />
+                  ))}
+                </div>
+              </div>
+            </section>
+
+            <section
+              className="flex h-full min-h-[34rem] overflow-hidden rounded-[1.15rem] border border-[#ffeaea]/10 bg-[#141414] p-6 shadow-[inset_0_1px_0_rgb(255_234_234/0.05)] transition-colors duration-300 ease-out hover:border-[#ffeaea]/15 md:p-7"
+              aria-label="Agencias tradicionales"
+            >
+              <div className="flex min-h-0 w-full flex-col">
+                <header className="flex min-h-24 flex-col items-start justify-start gap-4">
+                  <h3 className="text-3xl leading-none text-[#ffeaea] md:text-4xl">Agencias</h3>
+                  <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-[#6e6e6e]">
+                    Traditional service
+                  </span>
+                </header>
+
+                <div className="mt-2 grid flex-1 content-stretch">
+                  {agencyItems.map((item) => (
+                    <ComparisonRow key={item} item={item} tone="agency" />
+                  ))}
+                </div>
+              </div>
+            </section>
           </div>
-          <CursorReactiveCard className="comparison-column comparison-live">
-            <span className="mono text-[0.68rem] uppercase tracking-[0.15em] text-accent">Likeli</span>
-            {likeli.map((item) => (
-              <p key={item}>{item}</p>
-            ))}
-          </CursorReactiveCard>
         </div>
       </div>
     </section>

@@ -15,7 +15,6 @@ export default function TrustBar() {
     <section className="trust-ticker-section border-b hairline" aria-label="Categorias de negocios">
       <div className="lk-container">
         <div className="trust-ticker">
-          <span className="trust-ticker-label">Built for experience demand</span>
           <div className="trust-ticker-window">
             <div className="trust-ticker-track">
               {tickerItems.map((category, index) => (

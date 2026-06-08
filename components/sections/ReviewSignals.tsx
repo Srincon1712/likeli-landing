@@ -1,4 +1,3 @@
-import CursorReactiveCard from "@/components/ui/CursorReactiveCard";
 import SectionHeader from "@/components/ui/SectionHeader";
 
 const reviews = [
@@ -6,9 +5,14 @@ const reviews = [
   ["El contenido me convencio antes de preguntar.", "high intent"],
   ["La resena resolvio la duda que tenia.", "objection removed"],
   ["Senti que ya conocia el lugar.", "trust signal"],
+  ["Lo vi en Instagram y escribi por WhatsApp.", "channel match"],
+  ["La experiencia se veia demasiado bien para dejarla pasar.", "social proof"],
 ];
 
 export default function ReviewSignals() {
+  const leftColumn = reviews;
+  const rightColumn = [...reviews].reverse();
+
   return (
     <section className="section border-b hairline">
       <div className="lk-container grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
@@ -19,23 +23,38 @@ export default function ReviewSignals() {
         />
 
         <div className="review-intel-panel">
-          <div className="review-stack">
-            {reviews.map(([quote, tag], index) => (
-              <CursorReactiveCard key={quote} className={`review-signal-row review-signal-row-${index} p-4`}>
-                <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-accent">{tag}</span>
-                <p className="mt-3 text-lg leading-7 text-lk-beige">&quot;{quote}&quot;</p>
-              </CursorReactiveCard>
-            ))}
-          </div>
-          <aside className="review-classifier">
-            <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-faint">Classifier</span>
-            {["Trust signal", "Booking trigger", "Objection removed", "High intent", "Social proof"].map((item, index) => (
-              <div key={item} className="classifier-row">
-                <span>{item}</span>
-                <strong>{index === 1 ? "hot" : "match"}</strong>
+          <div className="review-marquee" aria-label="Resenas clasificadas como senales">
+            <div className="review-marquee-column review-marquee-down">
+              <div className="review-marquee-track">
+                {[0, 1].map((setIndex) => (
+                  <div key={setIndex} className="review-marquee-set" aria-hidden={setIndex === 1}>
+                    {leftColumn.map(([quote, tag]) => (
+                      <article key={`${quote}-${setIndex}`} className="review-signal-card">
+                        <span className="mono">{tag}</span>
+                        <p>&quot;{quote}&quot;</p>
+                        <small className="mono">signal / matched</small>
+                      </article>
+                    ))}
+                  </div>
+                ))}
               </div>
-            ))}
-          </aside>
+            </div>
+            <div className="review-marquee-column review-marquee-up">
+              <div className="review-marquee-track">
+                {[0, 1].map((setIndex) => (
+                  <div key={setIndex} className="review-marquee-set" aria-hidden={setIndex === 1}>
+                    {rightColumn.map(([quote, tag]) => (
+                      <article key={`${quote}-${setIndex}`} className="review-signal-card">
+                        <span className="mono">{tag}</span>
+                        <p>&quot;{quote}&quot;</p>
+                        <small className="mono">signal / matched</small>
+                      </article>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

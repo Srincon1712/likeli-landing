@@ -10,27 +10,22 @@ const journeySteps = [
   {
     title: "Descubre el video",
     detail: "El alcance sube, pero la senal queda suelta si no se captura al instante.",
-    value: "100",
   },
   {
     title: "Se interesa",
     detail: "La intencion aparece en guardados, clics y comentarios que suelen quedar sin lectura.",
-    value: "64",
   },
   {
     title: "Busca confianza",
     detail: "Resenas, pruebas y contexto no llegan a tiempo; la seguridad empieza a caer.",
-    value: "39",
   },
   {
     title: "Escribe o pregunta",
     detail: "La conversacion se dispersa entre canales y el seguimiento pierde precision.",
-    value: "21",
   },
   {
     title: "Decide reservar",
     detail: "Sin una ruta clara, solo una fraccion de la demanda termina en reserva medible.",
-    value: "09",
   },
 ];
 
@@ -53,9 +48,9 @@ export default function ProblemSection() {
               style={{ "--step-strength": `${100 - index * 14}%` } as ProblemStyle}
             >
               <div className="problem-step-top">
-                <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-faint">0{index + 1}</span>
-                <span className="problem-step-count mono">{step.value}</span>
+                <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-faint">Signal friction</span>
               </div>
+              <h3>{step.title}</h3>
               <div className="problem-visual" aria-hidden="true">
                 <span className="problem-signal-line" />
                 <span className="problem-bars">
@@ -69,7 +64,6 @@ export default function ProblemSection() {
                   ))}
                 </span>
               </div>
-              <h3>{step.title}</h3>
               <p>{step.detail}</p>
             </article>
           ))}
