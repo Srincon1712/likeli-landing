@@ -29,8 +29,8 @@ export default function InternalPage({ eyebrow, title, copy, modules, steps = []
             <p className="lead mt-7 max-w-2xl">{copy}</p>
             {!isLegal ? (
               <div className="mt-9 flex flex-wrap gap-3">
-                <Button href="/diagnostico">Analizar negocio</Button>
-                <Button href="/demo" variant="secondary">
+                <Button href="#analizar">Analizar negocio</Button>
+                <Button href="#demo" variant="secondary">
                   Ver demo
                 </Button>
               </div>
@@ -47,7 +47,7 @@ export default function InternalPage({ eyebrow, title, copy, modules, steps = []
               ))}
               <div className="inner-system-core">
                 <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-faint">flow</span>
-                <strong>{mode === "system" ? "Signal engine" : "Likeli layer"}</strong>
+                <strong>{mode === "system" ? "Motor Likeli" : "Likeli layer"}</strong>
               </div>
             </div>
           </SystemPanel>
@@ -61,8 +61,8 @@ export default function InternalPage({ eyebrow, title, copy, modules, steps = []
               <section key={item}>
                 <h2>{item}</h2>
                 <p>
-                  Texto legal temporal. Esta pagina mantiene estructura, lectura clara y consistencia visual mientras se
-                  prepara la version juridica final.
+                  Texto legal temporal. Esta página mantiene estructura, lectura clara y consistencia visual mientras se
+                  prepara la versión jurídica final.
                 </p>
               </section>
             ))}
@@ -75,7 +75,7 @@ export default function InternalPage({ eyebrow, title, copy, modules, steps = []
               <SectionHeader
                 eyebrow="System modules"
                 title="Una arquitectura visual lista para evolucionar."
-                copy="Estos modulos son temporales, pero la pagina ya se comporta como una superficie de producto real."
+                copy="Estos módulos muestran cómo Likeli organiza inteligencia, recursos y recomendaciones dentro de una superficie de producto real."
               />
               <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
                 {modules.map((module, index) => (
@@ -83,7 +83,7 @@ export default function InternalPage({ eyebrow, title, copy, modules, steps = []
                     <span className="mono text-[0.66rem] uppercase tracking-[0.15em] text-accent">module / 0{index + 1}</span>
                     <h3 className="mt-6 text-2xl leading-tight">{module}</h3>
                     <p className="copy mt-4">
-                      Placeholder visual para explicar esta capa con mas detalle en la siguiente fase de contenido.
+                      Capa del sistema para organizar información, reducir incertidumbre y apoyar mejores decisiones de contenido.
                     </p>
                   </CursorReactiveCard>
                 ))}
@@ -97,7 +97,7 @@ export default function InternalPage({ eyebrow, title, copy, modules, steps = []
                 <SectionHeader
                   eyebrow="Flow"
                   title="Flujo operativo inicial."
-                  copy="Una secuencia clara para que cada pagina tenga profundidad sin depender de texto largo."
+                  copy="Una secuencia clara para que cada página tenga profundidad sin depender de texto largo."
                 />
                 <div className="implementation-list">
                   {steps.map((step, index) => (
@@ -117,8 +117,8 @@ export default function InternalPage({ eyebrow, title, copy, modules, steps = []
                 <span className="eyebrow">Next layer</span>
                 <h2 className="mt-7 max-w-3xl text-5xl font-bold leading-[0.95] md:text-6xl">Solicita una lectura inicial.</h2>
                 <div className="mt-8 flex flex-wrap gap-3">
-                  <Button href="/diagnostico">Ir a diagnostico</Button>
-                  <Button href="/contacto" variant="secondary">
+                  <Button href="#analizar">Ir a diagnóstico</Button>
+                  <Button href="#demo" variant="secondary">
                     Contacto
                   </Button>
                 </div>

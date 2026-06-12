@@ -2,20 +2,20 @@ import Button from "@/components/ui/Button";
 
 export default function FinalCTA() {
   return (
-    <section className="section-tight">
+    <section id="demo" className="section-tight">
       <div className="lk-container">
         <div className="final-cta">
           <div className="hero-light hero-light-red" />
           <span className="eyebrow">Next signal</span>
           <h2 className="mt-7 max-w-4xl text-5xl font-bold leading-[0.95] md:text-7xl">
-            Convierte atencion en reservas reales.
+            Decide mejor qué publicar.
           </h2>
           <p className="lead mt-6 max-w-2xl">
-            Una primera lectura de tus canales puede mostrar donde ya existe demanda y donde se esta perdiendo.
+            Una primera lectura de tu negocio puede mostrar qué tipo de contenido deberías crear, qué oportunidades estás dejando pasar y cómo organizar tu estrategia con más claridad.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
-            <Button href="/diagnostico">Analizar mi negocio</Button>
-            <Button href="/demo" variant="secondary">
+            <Button href="#analizar">Analizar mi negocio</Button>
+            <Button href="#motor-likeli" variant="secondary">
               Ver demo
             </Button>
           </div>

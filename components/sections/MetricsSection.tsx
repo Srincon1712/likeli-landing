@@ -2,12 +2,12 @@ import MetricCard from "@/components/ui/MetricCard";
 import SectionHeader from "@/components/ui/SectionHeader";
 
 const metrics = [
-  ["Intent queries", "qualified", "Consultas que ya muestran contexto, deseo o urgencia."],
-  ["Conversation rate", "tracked", "Mensajes que avanzan hacia una decision y no solo interaccion."],
-  ["Content to WhatsApp", "mapped", "Piezas que disparan conversaciones utiles en canales reales."],
-  ["Trust lift", "visible", "Resenas y pruebas sociales que reducen dudas antes de reservar."],
-  ["Decision time", "shorter", "Tiempo estimado entre primer contacto y solicitud concreta."],
-  ["Best channel", "ranked", "Canales ordenados por senal, no solo por alcance."],
+  ["Idea potential", "scored", "Ideas comparadas segun patrones, contexto y oportunidad."],
+  ["Hook strength", "ranked", "Hooks ordenados por claridad, deseo y ajuste al negocio."],
+  ["Script score", "mapped", "Guiones evaluados por estructura, formato, duración y CTA."],
+  ["Review insight", "visible", "Reseñas usadas para detectar confianza, objeciones y frases útiles."],
+  ["Publish timing", "suggested", "Fechas recomendadas para ordenar la ejecución del contenido."],
+  ["Best format", "ranked", "Formatos priorizados por señal, no solo por alcance."],
 ];
 
 export default function MetricsSection() {
@@ -16,8 +16,8 @@ export default function MetricsSection() {
       <div className="lk-container">
         <SectionHeader
           eyebrow="Metrics"
-          title="Metricas disenadas para negocios de experiencia."
-          copy="Indicadores sobrios para entender demanda, confianza y conversion sin inflar numeros vacios."
+          title="Métricas diseñadas para decisiones de contenido."
+          copy="Indicadores sobrios para entender ideas, hooks, guiones, confianza y oportunidades sin inflar números vacíos."
         />
         <div className="mt-12 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {metrics.map(([label, value, detail]) => (

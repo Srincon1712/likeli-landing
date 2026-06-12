@@ -80,6 +80,7 @@
   html {
     min-height: 100%;
     background: var(--background);
+    scroll-padding-top: 5rem;
     scroll-behavior: smooth;
     text-rendering: geometricPrecision;
   }
@@ -264,6 +265,7 @@
     font-size: 0.78rem;
     font-weight: 600;
     letter-spacing: 0.02em;
+    white-space: nowrap;
     transition:
       transform var(--duration-base) var(--ease-out),
       border-color var(--duration-base) var(--ease-out),
@@ -304,9 +306,9 @@
   }
 
   .display {
-    font-size: clamp(3.1rem, 8vw, 7.4rem);
-    line-height: 0.86;
-    letter-spacing: 0;
+    font-size: clamp(2.75rem, 6vw, 5.25rem);
+    line-height: 0.95;
+    letter-spacing: -0.03em;
   }
 
   .title {
@@ -2007,7 +2009,12 @@
   }
 
   .pricing-card {
-    min-height: 30rem;
+    min-height: 100%;
+    border-color: rgb(255 255 255 / 0.1);
+    background:
+      linear-gradient(180deg, rgb(255 255 255 / 0.06), rgb(255 255 255 / 0.018)),
+      #1c1c1c;
+    box-shadow: 0 24px 70px rgb(0 0 0 / 0.24), inset 0 1px 0 rgb(255 255 255 / 0.06);
   }
 
   .pricing-featured {
@@ -2251,7 +2258,8 @@
   }
 
   .display {
-    font-size: clamp(3rem, 16vw, 4.8rem);
+    font-size: clamp(2.55rem, 12vw, 4rem);
+    line-height: 0.98;
   }
 
   .timeline::before {

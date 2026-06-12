@@ -2,20 +2,26 @@ import SectionHeader from "@/components/ui/SectionHeader";
 import Image from "next/image";
 
 const likeliItems = [
-  "Sistema orientado a reservas",
-  "Senales medibles de intencion",
-  "Contenido conectado a conversion",
-  "Resenas tratadas como datos",
-  "Aprendizaje continuo",
-  "Vision de producto SaaS",
+  "Sistema orientado a decisiones de contenido",
+  "Motor interno de análisis turístico",
+  "Portales personalizados por cliente",
+  "Ideas, hooks, captions, CTAs y guiones",
+  "Score y predicción por guion",
+  "Calendario con fechas recomendadas",
+  "Biblioteca de casos de éxito y fracaso",
+  "Benchmark de competencia e industria",
+  "Aprendizaje acumulativo",
+  "Visión de producto SaaS",
 ];
 
 const agencyItems = [
   "Publicaciones aisladas",
-  "Reportes de likes y alcance",
-  "Estrategia poco conectada a reservas",
-  "Resenas usadas como decoracion",
+  "Estrategia basada principalmente en intuición",
+  "Reportes centrados en likes y alcance",
+  "Poca conexión entre aprendizaje y siguiente contenido",
+  "Reseñas usadas solo como testimonios",
   "Optimizacion manual y lenta",
+  "Menor acumulacion de inteligencia propia",
   "Servicio dificil de escalar",
 ];
 
@@ -55,8 +61,8 @@ export default function ComparisonSection() {
       <div className="lk-container">
         <SectionHeader
           eyebrow="Positioning"
-          title="No es gestion de redes. Es infraestructura de demanda."
-          copy="Una comparacion simple para separar actividad visible de aprendizaje comercial."
+          title="No es gestión de redes. Es inteligencia para decidir qué publicar."
+          copy="Una comparación simple para separar ejecución manual de aprendizaje sistemático."
           align="center"
         />
 
@@ -84,7 +90,7 @@ export default function ComparisonSection() {
                     height={42}
                     className="h-9 w-auto object-contain"
                   />
-                  <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-[#d63a2f]">Demand system</span>
+                  <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-[#d63a2f]">Intelligence system</span>
                 </header>
 
                 <div className="mt-2 grid flex-1 content-stretch">
@@ -101,7 +107,7 @@ export default function ComparisonSection() {
             >
               <div className="flex min-h-0 w-full flex-col">
                 <header className="flex min-h-24 flex-col items-start justify-start gap-4">
-                  <h3 className="text-3xl leading-none text-[#ffeaea] md:text-4xl">Agencias</h3>
+                  <h3 className="text-3xl leading-none text-[#ffeaea] md:text-4xl">Agencias tradicionales</h3>
                   <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-[#6e6e6e]">
                     Traditional service
                   </span>

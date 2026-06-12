@@ -1,11 +1,14 @@
 const categories = [
   "Alojamientos boutique",
   "Glampings",
+  "Cabañas",
+  "Fincas turísticas",
   "Tours",
-  "Experiencias gastronomicas",
-  "Fincas turisticas",
+  "Experiencias gastronómicas",
   "Aventura",
+  "Turismo rural",
   "Restaurantes destino",
+  "Bienestar turístico",
 ];
 
 export default function TrustBar() {

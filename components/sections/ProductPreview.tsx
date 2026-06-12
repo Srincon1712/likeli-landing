@@ -3,13 +3,13 @@ import SectionHeader from "@/components/ui/SectionHeader";
 import SystemPanel from "@/components/ui/SystemPanel";
 
 const modules = [
-  { name: "Demand Signals", state: "active", detail: "social input" },
+  { name: "Ideas de contenido", state: "active", detail: "content input" },
   { name: "Review Intelligence", state: "learning", detail: "trust layer" },
-  { name: "Content Performance", state: "mapped", detail: "creative signal" },
-  { name: "Booking Intent", state: "scored", detail: "intent model" },
+  { name: "Guiones priorizados", state: "mapped", detail: "script signal" },
+  { name: "Score Likeli", state: "scored", detail: "prediction model" },
 ];
 
-const events = ["Reel saved", "WhatsApp question", "Review matched", "Booking intent"];
+const events = ["Idea detectada", "Hook sugerido", "Guion priorizado", "Fecha recomendada"];
 
 export default function ProductPreview() {
   return (
@@ -18,8 +18,8 @@ export default function ProductPreview() {
         <div className="grid gap-10 lg:grid-cols-[0.76fr_1.24fr] lg:items-center">
           <SectionHeader
             eyebrow="Product preview"
-            title="Hay producto detras de la demanda."
-            copy="Un preview conceptual de la capa operativa que conecta senales sociales con decisiones comerciales."
+            title="Cada negocio tiene su propio espacio de inteligencia."
+            copy="Los portales Likeli organizan ideas, guiones, calendario, casos, benchmarks, recomendaciones y recursos según el plan contratado."
           />
 
           <SystemPanel label="Likeli command layer" className="product-preview product-console">
@@ -41,8 +41,8 @@ export default function ProductPreview() {
 
               <div className="product-stream">
                 <div className="stream-header">
-                  <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-faint">Conversion timeline</span>
-                  <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-accent">Live signal</span>
+                  <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-faint">Content timeline</span>
+                  <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-accent">Live insight</span>
                 </div>
                 <div className="stream-track">
                   {events.map((event, index) => (
@@ -50,7 +50,7 @@ export default function ProductPreview() {
                       <span className="stream-dot" />
                       <div>
                         <strong>{event}</strong>
-                        <span>source / channel 0{index + 1}</span>
+                        <span>portal / modulo 0{index + 1}</span>
                       </div>
                     </div>
                   ))}
@@ -59,12 +59,12 @@ export default function ProductPreview() {
 
               <aside className="product-inspector">
                 <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-faint">Inspector</span>
-                <strong className="mt-4 block text-3xl leading-none text-lk-beige">Intent</strong>
+                <strong className="mt-4 block text-3xl leading-none text-lk-beige">Score</strong>
                 <div className="intent-meter mt-6">
                   <span />
                 </div>
                 <div className="mt-6 grid gap-3">
-                  {["review signal", "booking trigger", "channel match"].map((item) => (
+                  {["hook strength", "script score", "publish timing"].map((item) => (
                     <div key={item} className="inspector-row">
                       <span>{item}</span>
                       <strong>on</strong>

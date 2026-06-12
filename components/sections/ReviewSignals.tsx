@@ -1,12 +1,12 @@
 import SectionHeader from "@/components/ui/SectionHeader";
 
 const reviews = [
-  ["Vi el reel y termine reservando.", "booking trigger"],
-  ["El contenido me convencio antes de preguntar.", "high intent"],
-  ["La resena resolvio la duda que tenia.", "objection removed"],
-  ["Senti que ya conocia el lugar.", "trust signal"],
-  ["Lo vi en Instagram y escribi por WhatsApp.", "channel match"],
-  ["La experiencia se veia demasiado bien para dejarla pasar.", "social proof"],
+  ["Sentí que ya conocía el lugar antes de llegar.", "trust signal"],
+  ["La reseña resolvió la duda que tenía.", "objection removed"],
+  ["Vi el video y terminé escribiendo para reservar.", "booking trigger"],
+  ["El lugar se veía más cómodo de lo que imaginaba.", "content insight"],
+  ["Lo vi en Instagram y luego escribi por WhatsApp.", "channel match"],
+  ["Me convenció porque se veía real, no como publicidad.", "emotional proof"],
 ];
 
 export default function ReviewSignals() {
@@ -14,16 +14,16 @@ export default function ReviewSignals() {
   const rightColumn = [...reviews].reverse();
 
   return (
-    <section className="section border-b hairline">
+    <section id="portales" className="section border-b hairline">
       <div className="lk-container grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
         <SectionHeader
           eyebrow="Review intelligence"
-          title="Las resenas tambien son datos."
-          copy="Likeli trata comentarios y resenas como senales de confianza, intencion y conversion, no como testimonios decorativos."
+          title="Las reseñas también son datos."
+          copy="Likeli no trata las reseñas como decoración. Las usa como señales para entender qué genera confianza, qué objeciones se repiten, qué frases convierten mejor y qué emociones aparecen antes de una decisión."
         />
 
         <div className="review-intel-panel">
-          <div className="review-marquee" aria-label="Resenas clasificadas como senales">
+          <div className="review-marquee" aria-label="Reseñas clasificadas como señales">
             <div className="review-marquee-column review-marquee-down">
               <div className="review-marquee-track">
                 {[0, 1].map((setIndex) => (

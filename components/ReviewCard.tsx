@@ -5,9 +5,10 @@ import { useState } from "react";
 
 export type Review = {
   quote: string;
-  channel: "Instagram" | "TikTok" | "WhatsApp";
-  state: "converted" | "booked" | "high intent";
+  channel: string;
+  state: string;
   metric: string;
+  metricLabel?: string;
   time: string;
   tone: "red" | "beige" | "yellow" | "cool";
 };
@@ -54,7 +55,7 @@ export default function ReviewCard({ review, index }: ReviewCardProps) {
             </strong>
           </div>
           <div className="text-right">
-            <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-faint">signal</span>
+            <span className="mono text-[0.62rem] uppercase tracking-[0.14em] text-faint">{review.metricLabel ?? "signal"}</span>
             <strong className="mt-1 block text-2xl leading-none text-lk-beige">{review.metric}</strong>
           </div>
         </div>

@@ -1,6 +1,6 @@
 import SectionHeader from "@/components/ui/SectionHeader";
 
-const signals = ["comentarios", "preguntas", "resenas", "mensajes", "guardados", "clics", "conversaciones", "reservas"];
+const signals = ["ideas", "hooks", "captions", "CTAs", "guiones", "scores", "predicciones", "calendario"];
 
 export default function ContentIntelligence() {
   return (
@@ -8,8 +8,8 @@ export default function ContentIntelligence() {
       <div className="lk-container">
         <SectionHeader
           eyebrow="Content intelligence"
-          title="No medimos likes. Medimos intencion."
-          copy="La lectura importante esta en las capas donde una persona pasa de mirar a considerar, preguntar y reservar."
+          title="No medimos likes como destino. Leemos patrones para decidir."
+          copy="La lectura importante está en las capas donde una idea se convierte en hook, guion, score, predicción y calendario recomendado."
           align="center"
         />
 

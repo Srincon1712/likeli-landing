@@ -1,65 +1,65 @@
 const principles = [
   {
     label: "01",
-    title: "Claridad antes que decoración",
-    copy: "Cada pantalla explica qué es el alojamiento, por qué importa y cómo avanzar sin fricción.",
+    title: "Claridad antes que intuición",
+    copy: "Cada recomendación explica qué publicar, por qué importa y cómo llevar una idea a contenido accionable.",
   },
   {
     label: "02",
     title: "Sistema antes que piezas sueltas",
-    copy: "Landing, perfil, WhatsApp y contenido funcionan como una misma arquitectura comercial.",
+    copy: "Ideas, hooks, captions, CTAs, guiones y calendario funcionan como una misma arquitectura de contenido.",
   },
   {
     label: "03",
     title: "Velocidad con criterio",
-    copy: "Implementamos rápido, pero con una estructura visual sobria, legible y preparada para crecer.",
+    copy: "El sistema ayuda a avanzar rápido, pero con una estructura sobria, legible y preparada para aprender.",
   },
   {
     label: "04",
-    title: "Presencia premium",
-    copy: "La marca se siente más sólida, más confiable y más fácil de reservar desde el primer contacto.",
+    title: "Inteligencia acumulativa",
+    copy: "La marca aprende de patrones, casos, reseñas y resultados para decidir mejor el siguiente contenido.",
   },
 ];
 
 const plans = [
   {
-    tag: "Setup",
-    title: "Presencia digital completa",
-    description: "Base inicial para alojamientos que necesitan ordenar su presencia y activar un flujo claro.",
-    price: "Menos de 4 días",
-    items: ["Landing page", "WhatsApp optimizado", "Perfil revisado", "Guía de dominio y hosting", "Scripts base"],
+    tag: "Signals",
+    title: "Inteligencia base",
+    description: "Base para negocios que crean su propio contenido y necesitan saber qué publicar.",
+    price: "199.000 COP / mes",
+    items: ["20 ideas", "20 hooks", "20 captions", "20 CTAs", "Tendencias y oportunidades"],
   },
   {
-    tag: "Quincenal",
-    title: "Sistema de contenido",
-    description: "Acompañamiento para mantener la marca visible con dirección visual y cadencia constante.",
-    price: "$300.000 COP",
-    items: ["15 piezas", "Calendario", "Guía de tomas", "Edición profesional", "Organización en Notion"],
+    tag: "Pro",
+    title: "Validación de potencial",
+    description: "Sistema para descubrir qué publicar y validar cuáles ideas tienen mayor potencial.",
+    price: "599.000 COP / mes",
+    items: ["30 ideas", "12 guiones", "Predicción", "Puntuación Likeli", "Benchmark"],
   },
   {
-    tag: "Mensual",
-    title: "Crecimiento continuo",
-    description: "Mayor volumen, más aprendizaje visual y una presencia digital sostenida durante el mes.",
-    price: "$550.000 COP",
-    items: ["35 piezas", "Continuidad visual", "Ritmo de publicación", "Optimización de flujo", "Revisión mensual"],
+    tag: "Elite",
+    title: "Ejecución acelerada",
+    description: "Inteligencia avanzada con apoyo operativo para acelerar la ejecución del contenido.",
+    price: "1.199.000 COP / mes",
+    items: ["40 ideas", "16 guiones", "8 revisiones", "10 videos editados", "Recursos avanzados"],
   },
   {
     tag: "Custom",
-    title: "Arquitectura a medida",
-    description: "Para operaciones con necesidades específicas de contenido, estructura o posicionamiento.",
+    title: "Portal a medida",
+    description: "Para operaciones turísticas con necesidades específicas de inteligencia, recursos o investigación.",
     price: "A medida",
-    items: ["Alcance definido", "Sistema adaptable", "Prioridades por etapa", "Dirección estratégica", "WhatsApp directo"],
+    items: ["Alcance definido", "Sistema adaptable", "Prioridades por etapa", "Dirección estratégica", "Portal personalizado"],
   },
 ];
 
 const reviews = [
   {
-    quote: "Muy bien, la verdad me ha parecido muy chévere su acompañamiento y que siempre están pendientes.",
-    name: "El Refugio del Oso de Anteojos",
+    quote: "Sentí que ya conocía el lugar antes de llegar.",
+    name: "Trust signal",
   },
   {
-    quote: "La puntualidad y que están pendientes está muy bien.",
-    name: "Guadalajara Glamping",
+    quote: "Me convenció porque se veía real, no como publicidad.",
+    name: "Emotional proof",
   },
 ];
 
@@ -67,22 +67,22 @@ const faqs = [
   {
     question: "¿Likeli trabaja solo con alojamientos?",
     answer:
-      "Sí. El enfoque está pensado para glampings, cabañas, hoteles boutique, hospedajes rurales y propuestas similares en Colombia.",
+      "No. Likeli está enfocado en turismo y experiencias: alojamientos, glampings, cabañas, fincas, tours, gastronomía, aventura y bienestar.",
   },
   {
-    question: "¿En cuánto tiempo puede estar lista la base digital?",
+    question: "¿Qué entrega Likeli?",
     answer:
-      "El setup inicial busca dejar una estructura sólida en menos de 4 días, siempre que los materiales estén listos para avanzar.",
+      "Entrega ideas, hooks, captions, CTAs, guiones, scores, predicciones, calendarios recomendados, casos, benchmarks y recursos según el plan.",
   },
   {
-    question: "¿Qué incluye la landing page?",
+    question: "¿Likeli promete viralidad?",
     answer:
-      "Una página clara, alineada visualmente con la marca, conectada con el flujo de contacto y pensada para explicar rápido la propuesta.",
+      "No. Likeli reduce incertidumbre y ayuda a tomar mejores decisiones de contenido, pero no promete resultados garantizados.",
   },
   {
-    question: "¿Necesito saber de hosting, dominio o contenido?",
+    question: "¿Necesito producir todo desde cero?",
     answer:
-      "No. Parte del trabajo es simplificar el proceso y dejar una guía clara para que no tengas que improvisar.",
+      "No. El sistema puede partir del contexto del negocio, contenido existente, referentes, tendencias y casos de industria.",
   },
 ];
 
@@ -96,10 +96,10 @@ export default function Benefits() {
           <div className="grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
             <div className="section-head lg:sticky lg:top-28">
               <span className="eyebrow">Sistema / metodología</span>
-              <h2 className="title">No hacemos contenido aislado. Diseñamos una operación digital.</h2>
+              <h2 className="title">No hacemos contenido aislado. Construimos inteligencia de contenido.</h2>
               <p className="lead">
-                Likeli ordena los puntos que normalmente viven desconectados: presentación, contacto, contenido y
-                confianza. El resultado es una presencia más clara, más rápida de entender y más fácil de convertir.
+                Likeli ordena los puntos que normalmente viven desconectados: ideas, formatos, hooks, reseñas, casos y
+                calendario. El resultado es una estrategia más clara, priorizada y accionable.
               </p>
             </div>
 
@@ -117,18 +117,18 @@ export default function Benefits() {
           <div className="mt-16 grid gap-4 md:grid-cols-2">
             <article className="panel-muted p-7 md:p-8">
               <span className="section-kicker">Problema</span>
-              <h3 className="mt-5 text-3xl leading-tight">Un buen alojamiento puede perder reservas por verse improvisado.</h3>
+              <h3 className="mt-5 text-3xl leading-tight">Un buen negocio turístico puede publicar mucho sin aprender lo suficiente.</h3>
               <p className="copy mt-5">
-                Perfil incompleto, WhatsApp sin flujo, contenido sin dirección y una landing que no comunica el valor real
-                crean fricción donde debería haber confianza.
+                Ideas sueltas, formatos elegidos por intuición, hooks débiles y aprendizajes dispersos crean fricción
+                donde deberia haber claridad.
               </p>
             </article>
             <article className="panel-muted p-7 md:p-8">
               <span className="section-kicker">Solución</span>
-              <h3 className="mt-5 text-3xl leading-tight">Una presencia digital integrada, limpia y accionable.</h3>
+              <h3 className="mt-5 text-3xl leading-tight">Una capa de inteligencia integrada, clara y accionable.</h3>
               <p className="copy mt-5">
-                Convertimos cada punto de contacto en parte de un mismo sistema: claro para el usuario, manejable para la
-                operación y consistente para la marca.
+                Organizamos cada señal de contenido como parte de un mismo sistema: útil para decidir, manejable para operar
+                y consistente para la marca.
               </p>
             </article>
           </div>
@@ -139,12 +139,12 @@ export default function Benefits() {
         <div className="lk-container">
           <div className="grid gap-6 md:grid-cols-[1fr_0.72fr] md:items-end">
             <div className="section-head">
-              <span className="eyebrow">Planes / infraestructura</span>
+              <span className="eyebrow">Planes / inteligencia</span>
               <h2 className="title">Elige el nivel de estructura que necesita tu operación.</h2>
             </div>
             <p className="copy md:pb-2">
-              Todos los planes comparten la misma lógica: menos ruido visual, más claridad comercial y un sistema que se
-              pueda mantener en el tiempo.
+              Todos los planes comparten la misma lógica: menos incertidumbre, más claridad de contenido y un sistema que
+              pueda aprender en el tiempo.
             </p>
           </div>
 
@@ -177,7 +177,7 @@ export default function Benefits() {
           <div className="grid gap-10 md:grid-cols-[0.8fr_1.2fr] md:items-start">
             <div className="section-head">
               <span className="eyebrow">Clientes / señal real</span>
-              <h2 className="title">Acompañamiento claro, puntual y presente.</h2>
+              <h2 className="title">Las reseñas también alimentan el sistema.</h2>
             </div>
 
             <div className="grid gap-4">
@@ -202,7 +202,7 @@ export default function Benefits() {
             <h2 className="title">Preguntas frecuentes</h2>
             <p className="lead">
               Lo esencial para entender cómo funciona Likeli, qué incluye el proceso y cómo se adapta al ritmo de un
-              alojamiento real.
+              negocio turístico real.
             </p>
           </aside>
 

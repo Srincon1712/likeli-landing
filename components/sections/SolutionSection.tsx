@@ -5,29 +5,29 @@ import { useState } from "react";
 
 const modules = [
   {
-    label: "Signal capture",
-    title: "Captura senales",
-    copy: "Convierte contenido, clics y respuestas dispersas en una entrada comun de demanda.",
+    label: "Captura señales",
+    title: "Captura señales",
+    copy: "Convierte tendencias, referencias, casos reales y comportamiento de audiencia en entradas organizadas para el Motor Likeli.",
   },
   {
-    label: "Intent engine",
-    title: "Detecta intencion",
-    copy: "Separa ruido de interes real y prioriza las senales que estan cerca de reservar.",
+    label: "Genera ideas",
+    title: "Genera ideas",
+    copy: "A partir del contexto del negocio, el sistema propone ideas adaptadas al tipo de experiencia, público, ubicación y etapa comercial.",
   },
   {
-    label: "Conversation layer",
-    title: "Organiza conversaciones",
-    copy: "Agrupa preguntas, contexto y seguimiento para que nada importante se enfrie.",
+    label: "Prioriza oportunidades",
+    title: "Prioriza oportunidades",
+    copy: "De un conjunto inicial de ideas, Likeli selecciona las que tienen mayor posibilidad de funcionar según patrones observados.",
   },
   {
-    label: "Trust routing",
-    title: "Activa confianza",
-    copy: "Muestra pruebas, resenas y razones de decision cuando la intencion necesita seguridad.",
+    label: "Construye guiones",
+    title: "Construye guiones",
+    copy: "Cada idea priorizada se convierte en guiones con hook, caption, CTA, formato, duración, estructura, score y predicción.",
   },
   {
-    label: "Booking loop",
-    title: "Optimiza reservas",
-    copy: "Aprende que canal, mensaje y contenido empujan demanda hasta una accion medible.",
+    label: "Organiza calendario",
+    title: "Organiza el calendario",
+    copy: "Los guiones se distribuyen en un calendario con fechas recomendadas de publicación para darle orden operativo a la estrategia.",
   },
 ];
 
@@ -39,12 +39,12 @@ export default function SolutionSection() {
   };
 
   return (
-    <section id="sistema" className="section border-b hairline">
+    <section id="motor-likeli" className="section border-b hairline">
       <div className="lk-container solution-layout">
         <SectionHeader
-          eyebrow="Solution / connected demand"
-          title="Likeli conecta contenido, intencion y reservas."
-          copy="Una capa de producto para entender que contenido mueve demanda, que canal convierte y que senales merecen atencion."
+          eyebrow="Solution / Likeli intelligence"
+          title="Likeli convierte datos, patrones y casos reales en recomendaciones de contenido."
+          copy="Una capa de producto para transformar información dispersa en ideas, guiones, calendarios y decisiones más claras para negocios turísticos."
         />
 
         <div className="solution-deck-wrap">

@@ -1,11 +1,11 @@
 import SectionHeader from "@/components/ui/SectionHeader";
 
 const steps = [
-  "Analizar presencia social",
-  "Detectar senales de intencion",
-  "Disenar contenido orientado a reserva",
-  "Activar canales de conversion",
-  "Medir conversaciones y resenas",
+  "Analizar contexto turístico",
+  "Detectar patrones de contenido",
+  "Disenar ideas y hooks",
+  "Construir guiones priorizados",
+  "Organizar calendario recomendado",
   "Repetir lo que funciona",
 ];
 
@@ -15,8 +15,8 @@ export default function HowItWorks() {
       <div className="lk-container">
         <SectionHeader
           eyebrow="Operating model"
-          title="Un sistema de demanda social."
-          copy="Un ciclo compacto para transformar senales dispersas en decisiones de contenido, canal y conversion."
+          title="Un sistema de inteligencia para contenido turístico."
+          copy="Un ciclo compacto para transformar señales dispersas en ideas, guiones, scores, predicciones y decisiones de contenido."
           align="center"
         />
 

@@ -16,9 +16,9 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Likeli | Infraestructura digital para alojamientos",
+  title: "Likeli | Sistema de Inteligencia para Contenido Turístico",
   description:
-    "Likeli construye sistemas digitales claros, veloces y precisos para alojamientos que necesitan una presencia premium y coherente.",
+    "Likeli construye inteligencia para contenido turístico con portales claros, precisos y orientados a mejores decisiones.",
   icons: {
     icon: "/logos/li/li-red-in-beige.png",
     shortcut: "/logos/li/li-red-in-beige.png",
@@ -34,6 +34,7 @@ export default function RootLayout({
   return (
     <html
       lang="es"
+      data-scroll-behavior="smooth"
       className={`${spaceGrotesk.variable} ${ibmPlexMono.variable} h-full scroll-smooth antialiased`}
     >
       <body className="flex min-h-dvh flex-col bg-background text-foreground">

@@ -105,9 +105,9 @@ const logoVariants: Record<LogoVariant, { src: string; alt: string; ratio: "full
 };
 
 const fullSizes: Record<LogoSize, { width: number; height: number; className: string }> = {
-  sm: { width: 86, height: 28, className: "h-7 w-auto" },
-  md: { width: 112, height: 36, className: "h-9 w-auto" },
-  lg: { width: 148, height: 48, className: "h-12 w-auto" },
+  sm: { width: 86, height: 28, className: "h-auto w-[86px]" },
+  md: { width: 112, height: 36, className: "h-auto w-[112px]" },
+  lg: { width: 148, height: 48, className: "h-auto w-[148px]" },
   icon: { width: 44, height: 44, className: "size-11" },
 };
 

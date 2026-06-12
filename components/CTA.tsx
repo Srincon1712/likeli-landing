@@ -8,7 +8,7 @@ export default function CTA() {
           <div className="max-w-3xl">
             <span className="eyebrow">Siguiente paso</span>
             <h2 className="mt-6 text-4xl leading-[0.98] md:text-5xl">
-              Construyamos una presencia digital que se entienda y se pueda reservar.
+              Construyamos una estrategia de contenido con más claridad.
             </h2>
           </div>
           <a href={whatsappLink} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
